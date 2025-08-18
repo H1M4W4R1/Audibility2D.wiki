@@ -4,5 +4,5 @@ Audibility2D is a framework designed for 2D Tilemap-based games created in Unity
 
 It was designed to operate using Jobs and Burst to reach as much performance as possible.
 
-# Navigation
+## Navigation
 Use menu on the right to find interesting section and review it.
