@@ -1,7 +1,8 @@
 # About
-Audibility2D is a framework designed for 2D Tilemap-based games created in Unity3D that simplifies detection of sound propagation around the map. It uses AudibleSound(s) component(s) to create audio sources and additional tilemap with AudibleTile(s) to define sound propagation rules (mostly dapnening properties of various materials).
+**Audibility2D** is a high-performance framework for 2D Tilemap-based games in Unity3D, designed to simplify the simulation and detection of sound propagation across the map. It leverages **AudibleSound** components to represent audio sources and a dedicated tilemap of **AudibleTile** objects to define propagation behaviors, such as material-dependent damping properties.
 
-It was designed to operate using Jobs and Burst to reach as much performance as possible.
+Built with **Unity Jobs** and **Burst Compiler** support, Audibility2D is optimized for maximum efficiency, enabling real-time audio propagation simulation even in relatively complex tilemap layouts.
 
 # Navigation
-Use menu on the right to find interesting section and review it.
+
+Use the menu on the right to explore specific sections and learn more about the framework.
